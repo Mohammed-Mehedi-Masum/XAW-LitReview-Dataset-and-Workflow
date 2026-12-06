@@ -1,4 +1,3 @@
-"""Reproducible criterion-level structural audit of 50 stratified GPT-5-mini explanations."""
 import os
 import re
 import pandas as pd
