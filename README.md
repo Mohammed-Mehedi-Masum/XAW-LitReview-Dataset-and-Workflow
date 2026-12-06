@@ -1,8 +1,8 @@
-# An explainable agentic workflow for confidence gated human in the loop scientific literature screening
+# An Explainable Agentic Workflow for Confidence Gated Human in the Loop Scientific Literature Screening
 
 This repository contains the dataset, n8n workflow configuration, raw model experimental outputs, stratified explanation audit sample, and Python evaluation scripts for the proof-of-concept paper:
 
-> **An explainable agentic workflow for confidence gated human in the loop scientific literature screening**  
+> **An Explainable Agentic Workflow for Confidence Gated Human in the Loop Scientific Literature Screening**  
 > Mohammed Mehedi Masum and Mahfuzulhoq Chowdhury  
 > Department of Computer Science and Engineering, Chittagong University of Engineering and Technology (CUET), Bangladesh.
 
